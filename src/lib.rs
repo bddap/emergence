@@ -102,7 +102,6 @@ impl AoC {
         std::fs::read_to_string(path).map(Some)
     }
 
-    /// Read the given text for the specified day to the cache
     fn write(&self, day: usize, text: &str) -> io::Result<()> {
         std::fs::write(self.loc(day), text)
     }
